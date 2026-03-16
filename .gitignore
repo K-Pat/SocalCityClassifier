@@ -1,0 +1,27 @@
+# Model weights (too large for git)
+model.pt
+*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# Environment
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (if you don't want to commit training data)
+data/
+*.zip
